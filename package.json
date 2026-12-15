@@ -8,7 +8,7 @@
   "scripts": {
     "build": "NODE_ENV=production node esbuild.config.mjs",
     "dev": "node esbuild.config.mjs",
-    "lint": "node scripts/lint.mjs",
+    "lint": "node scripts/lint.mjs && eslint . --max-warnings=0",
     "typecheck": "tsc --noEmit",
     "test": "npm run build:test && node --test tests/*.test.mjs && npm run build && node scripts/smoke.mjs",
     "build:test": "esbuild src/sort.ts --bundle --platform=node --format=esm --outfile=dist/sort.mjs",
@@ -20,7 +20,10 @@
   "devDependencies": {
     "@types/node": "^24.10.1",
     "esbuild": "^0.25.12",
+    "eslint": "9.39.4",
+    "eslint-plugin-obsidianmd": "0.6.0",
     "obsidian": "^1.8.7",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "typescript-eslint": "8.73.0"
   }
 }
