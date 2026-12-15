@@ -33,13 +33,13 @@ npm run smoke:cdp
 npm run community:check
 ```
 
-`npm run sync:test-vault` copies only `main.js`, `manifest.json`, and `styles.css` to:
+`npm run sync:test-vault` copies only `main.js`, `manifest.json`, and `styles.css` to the plugin folder of a separate test vault:
 
 ```text
-/mnt/c/Users/viggo/github/obsidian-test-vault/.obsidian/plugins/folder-sort-z-to-a
+path/to/obsidian-test-vault/.obsidian/plugins/folder-sort-z-to-a
 ```
 
-The sync script refuses `Syncthing/vault` targets.
+The default target is `DEFAULT_TARGET` in `scripts/sync-test-vault.mjs`. The sync script refuses `Syncthing/vault` targets.
 
 ## Release
 
