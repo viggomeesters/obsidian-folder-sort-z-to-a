@@ -28,7 +28,7 @@ npm run lint
 npm run typecheck
 npm test
 npm run build
-npm run sync:test-vault
+npm run sync:test-vault -- path/to/obsidian-test-vault/.obsidian/plugins/folder-sort-z-to-a
 npm run smoke:cdp
 npm run community:check
 ```
@@ -39,7 +39,7 @@ npm run community:check
 path/to/obsidian-test-vault/.obsidian/plugins/folder-sort-z-to-a
 ```
 
-The default target is `DEFAULT_TARGET` in `scripts/sync-test-vault.mjs`. The sync script refuses `Syncthing/vault` targets.
+There is no default target: without the path argument the script stops with a message. It refuses any path that does not end in that plugin folder, and a test vault that sits inside another vault.
 
 ## Release
 
